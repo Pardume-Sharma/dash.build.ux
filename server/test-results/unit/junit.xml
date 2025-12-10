@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="32" failures="16" errors="0" time="7.297">
+  <testsuite name="Error Handler Middleware" errors="0" failures="0" skipped="0" timestamp="2025-12-10T14:40:35" time="4.274" tests="7">
+    <testcase classname="Error Handler Middleware" name="should handle validation errors" time="0.02">
+    </testcase>
+    <testcase classname="Error Handler Middleware" name="should handle cast errors" time="0.001">
+    </testcase>
+    <testcase classname="Error Handler Middleware" name="should handle duplicate key errors" time="0">
+    </testcase>
+    <testcase classname="Error Handler Middleware" name="should handle errors with status codes" time="0">
+    </testcase>
+    <testcase classname="Error Handler Middleware" name="should handle errors with statusCode property" time="0.001">
+    </testcase>
+    <testcase classname="Error Handler Middleware" name="should handle generic errors" time="0">
+    </testcase>
+    <testcase classname="Error Handler Middleware" name="should handle errors without message" time="0">
+    </testcase>
+  </testsuite>
+  <testsuite name="AsyncHandler Utility" errors="0" failures="1" skipped="0" timestamp="2025-12-10T14:40:35" time="4.312" tests="4">
+    <testcase classname="AsyncHandler Utility" name="should handle successful async operations" time="0.029">
+    </testcase>
+    <testcase classname="AsyncHandler Utility" name="should handle async errors and pass them to next" time="0.001">
+    </testcase>
+    <testcase classname="AsyncHandler Utility" name="should handle synchronous errors" time="0">
+      <failure>Error: Sync error
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/asyncHandler.test.ts:32:23)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="AsyncHandler Utility" name="should preserve function context" time="0.001">
+    </testcase>
+  </testsuite>
+  <testsuite name="Logger Utility" errors="0" failures="9" skipped="0" timestamp="2025-12-10T14:40:35" time="4.822" tests="11">
+    <testcase classname="Logger Utility › info logging" name="should log info messages" time="0.023">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;INFO&quot;, StringContaining &quot;This is an info message&quot;
+
+Number of calls: 0
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:21:34)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › info logging" name="should log info with additional data" time="0.001">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;INFO&quot;, StringContaining &quot;User logged in&quot;, {&quot;email&quot;: &quot;test@example.com&quot;, &quot;userId&quot;: &quot;123&quot;}
+
+Number of calls: 0
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:27:34)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › error logging" name="should log error messages" time="0.002">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;ERROR&quot;, StringContaining &quot;This is an error message&quot;
+Received: &quot;[ERROR] 2025-12-10T14:40:40.003Z - This is an error message&quot;, &quot;&quot;
+
+Number of calls: 1
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:34:35)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › error logging" name="should log error objects" time="0">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;ERROR&quot;, StringContaining &quot;An error occurred&quot;, [Error: Test error]
+Received: &quot;[ERROR] 2025-12-10T14:40:40.006Z - An error occurred&quot;, [Error: Test error]
+
+Number of calls: 1
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:39:35)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › warn logging" name="should log warning messages" time="0.001">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;WARN&quot;, StringContaining &quot;This is a warning&quot;
+Received: &quot;[WARN] 2025-12-10T14:40:40.006Z - This is a warning&quot;, &quot;&quot;
+
+Number of calls: 1
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:46:34)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › debug logging" name="should log debug messages in development" time="0.001">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;DEBUG&quot;, StringContaining &quot;Debug information&quot;
+
+Number of calls: 0
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:55:33)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › debug logging" name="should not log debug messages in production" time="0.001">
+    </testcase>
+    <testcase classname="Logger Utility › log formatting" name="should include timestamp in log messages" time="0.001">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringMatching /\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/, Any&lt;String&gt;
+
+Number of calls: 0
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:70:34)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › log formatting" name="should include log level in messages" time="0">
+    </testcase>
+    <testcase classname="Logger Utility › structured logging" name="should handle objects in log data" time="0.001">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;INFO&quot;, StringContaining &quot;User action&quot;, {&quot;action&quot;: &quot;login&quot;, &quot;metadata&quot;: {&quot;ip&quot;: &quot;192.168.1.1&quot;, &quot;userAgent&quot;: &quot;Mozilla/5.0&quot;}, &quot;timestamp&quot;: &quot;2025-12-10T14:40:40.012Z&quot;, &quot;userId&quot;: &quot;123&quot;}
+
+Number of calls: 0
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:89:34)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+    <testcase classname="Logger Utility › structured logging" name="should handle arrays in log data" time="0">
+      <failure>Error: expect(jest.fn()).toHaveBeenCalledWith(...expected)
+
+Expected: StringContaining &quot;ERROR&quot;, StringContaining &quot;Multiple errors occurred&quot;, {&quot;errors&quot;: [&quot;Error 1&quot;, &quot;Error 2&quot;, &quot;Error 3&quot;]}
+Received: &quot;[ERROR] 2025-12-10T14:40:40.013Z - Multiple errors occurred&quot;, {&quot;errors&quot;: [&quot;Error 1&quot;, &quot;Error 2&quot;, &quot;Error 3&quot;]}
+
+Number of calls: 1
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/utils/logger.test.ts:94:35)
+    at Promise.then.completed (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:298:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/utils.js:231:10)
+    at _callCircusTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at _runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:252:3)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:126:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at _runTestsForDescribeBlock (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:121:9)
+    at run (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/run.js:71:3)
+    at runAndTransformResultsToJestFormat (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+    at jestAdapter (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+    at runTestInternal (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:367:16)
+    at runTest (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/runTest.js:444:34)
+    at Object.worker (/Users/PASHARMA2501/Desktop/hackathon/server/node_modules/jest-runner/build/testWorker.js:106:12)</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="Dashboard Controller" errors="0" failures="6" skipped="0" timestamp="2025-12-10T14:40:35" time="6.674" tests="10">
+    <testcase classname="Dashboard Controller › create" name="should create a new dashboard successfully" time="0.024">
+    </testcase>
+    <testcase classname="Dashboard Controller › create" name="should return 409 if dashboard slug already exists" time="0.005">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: false
+Received: undefined
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/controllers/dashboard.controller.test.ts:67:43)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="Dashboard Controller › create" name="should validate required fields" time="0.006">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 400
+Received: 500
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/controllers/dashboard.controller.test.ts:77:37)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="Dashboard Controller › getBySlug" name="should return dashboard with components" time="0.004">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 200
+Received: 500
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/controllers/dashboard.controller.test.ts:98:37)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="Dashboard Controller › getBySlug" name="should return 404 if dashboard not found" time="0.003">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: false
+Received: undefined
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/controllers/dashboard.controller.test.ts:111:43)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="Dashboard Controller › update" name="should update dashboard successfully" time="0.003">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 200
+Received: 500
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/controllers/dashboard.controller.test.ts:130:37)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="Dashboard Controller › update" name="should hash password when updating to password-protected" time="0.003">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 200
+Received: 500
+    at Object.&lt;anonymous&gt; (/Users/PASHARMA2501/Desktop/hackathon/server/src/__tests__/unit/controllers/dashboard.controller.test.ts:149:37)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)</failure>
+    </testcase>
+    <testcase classname="Dashboard Controller › delete" name="should delete dashboard and its components" time="0.002">
+    </testcase>
+    <testcase classname="Dashboard Controller › verifyPassword" name="should verify correct password" time="0.003">
+    </testcase>
+    <testcase classname="Dashboard Controller › verifyPassword" name="should reject incorrect password" time="0.002">
+    </testcase>
+  </testsuite>
+</testsuites>
